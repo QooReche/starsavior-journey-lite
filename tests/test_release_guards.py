@@ -28,6 +28,7 @@ def test_finished_db_threads_are_pruned(monkeypatch):
     class FakeThread:
         def __init__(self, store, manual=False):
             self.finished_ok = SimpleNamespace(connect=lambda f: None)
+            self.reco_updated = SimpleNamespace(connect=lambda f: None)
             started.append(self)
 
         def isRunning(self):
@@ -37,7 +38,7 @@ def test_finished_db_threads_are_pruned(monkeypatch):
             pass
 
     monkeypatch.setattr(jhm, "DbThread", FakeThread)
-    fake = SimpleNamespace(_db_threads=[done], store=None, on_db_loaded=lambda *a: None)
+    fake = SimpleNamespace(_db_threads=[done], store=None, on_db_loaded=lambda *a: None, watcher=SimpleNamespace(request_reco_reload=lambda: None))
     jhm.MouseHoverManager.start_db(fake, False)
     assert len(started) == 1 and fake._db_threads == [started[0]]       # 끝난 스레드는 목록에서 빠지고 새로 하나만 시작
 

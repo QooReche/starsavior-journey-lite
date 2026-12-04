@@ -880,6 +880,7 @@ class ScreenWatcher(QThread):
         self.equip_getter = equip_getter or (lambda: False)         # show_savior_equip
         self._eq = None                                             # jh_equip.EquipTracker (지연 생성)
         self._saviors = None                                        # jh_savior.load_reco() (지연 로딩)
+        self._reco_reload = False                                   # DB 새로고침으로 추천 데이터가 바뀜: 다음 스캔에서 다시 읽는다
         self._sv_next = 0.0
         self._sv_reset()
         self.lang_getter = lang_getter or (lambda: "ko")
@@ -924,6 +925,20 @@ class ScreenWatcher(QThread):
                 log(f"[장비] 인식 해제 {why}")
                 self.equip_changed.emit(None)
 
+    def request_reco_reload(self):
+        """추천 데이터 캐시가 새로 받아졌을 때(GUI 스레드): 플래그만 세우고, 실제 비우기는 스캔 루프가 한다(스레드 경합 방지)."""
+        self._reco_reload = True
+
+    def _apply_reco_reload(self):
+        if not self._reco_reload:
+            return
+        self._reco_reload = False
+        self._sv_clear("(추천 데이터 갱신)")
+        self._eq_clear("(추천 데이터 갱신)")
+        self._saviors, self._eq = None, None                        # 아래 지연 로딩이 새 캐시를 읽고 장비 추적기를 새로 만든다
+        self._sv_next = 0.0
+        log("[구원자] 추천 데이터가 갱신되어 다시 읽습니다")
+
     def request_equip_recheck(self):
         """장비 화면에서 마우스 클릭 직후(좌우 화살표로 구원자가 바뀔 수 있음): 확정을 풀고 다음 루프에서 바로 다시 식별한다."""
         if self._eq is not None:
@@ -931,6 +946,7 @@ class ScreenWatcher(QThread):
 
     def _scan_equip(self, sct, rect):
         """구원자 '장비' 화면이면 부제/이름으로 구원자를 식별한다(1초 간격). 이벤트 화면에서는 호출하지 않는다."""
+        self._apply_reco_reload()
         if self._saviors is None:
             self._saviors = jh_savior.load_reco()
             log(f"[구원자] 추천 데이터 {len(self._saviors)}명 로드")
@@ -1130,6 +1146,7 @@ class ScreenWatcher(QThread):
 
     def _scan_savior(self, sct, rect):
         """'여정 시작' 머리글이 보이면 [부제][이름] 줄을 읽어 구원자를 식별한다(1초 간격). 이벤트 화면에서는 호출하지 않는다."""
+        self._apply_reco_reload()
         now = time.monotonic()
         if now < self._sv_next:
             return
@@ -1456,6 +1473,7 @@ def _seed_in_use(store):
 
 class DbThread(QThread):
     finished_ok = pyqtSignal(object, str, str)      # cache(list), status, message
+    reco_updated = pyqtSignal()                     # 구원자 추천 데이터 캐시가 새로 받아짐(켜 둔 채로 바로 반영)
 
     def __init__(self, store, manual=False):
         super().__init__()
@@ -1521,11 +1539,13 @@ class DbThread(QThread):
             changed = changed or bool(r2 and r2.changed)
         except Exception as e:
             log(f"[V2 갱신 예외] {e}\n{traceback.format_exc()}")
-        try:                                        # 구원자 추천 데이터 갱신(백그라운드): 새 데이터는 다음 실행부터 사용, 실패는 로그만
+        try:                                        # 구원자 추천 데이터 갱신(백그라운드): 새 데이터는 reco_updated 신호로 켜 둔 채 바로 반영, 실패는 로그만
             upd_reco = getattr(self.store, "update_reco", None)
             r3 = upd_reco(manual=self.manual and status != "cooldown") if upd_reco else None
             if r3 is not None and r3.status in ("updated", "offline", "skipped_version"):
                 log(f"[추천 데이터] {r3.status}: {r3.message}")
+            if r3 is not None and r3.changed:
+                self.reco_updated.emit()
         except Exception as e:
             log(f"[추천 데이터 갱신 예외] {type(e).__name__}")
         if sent_cache and not changed:
@@ -2070,6 +2090,7 @@ class MouseHoverManager(QWidget):
             return
         t = DbThread(self.store, manual=manual)
         t.finished_ok.connect(lambda c, s, m, man=manual: self.on_db_loaded(c, s, m, man))
+        t.reco_updated.connect(self.watcher.request_reco_reload)
         self._db_threads.append(t)
         t.start()
 
