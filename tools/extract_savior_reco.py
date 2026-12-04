@@ -136,6 +136,13 @@ def parse_stat_priority(core_js):
     body = core_js[s:_balanced(core_js, s, "{", "}") + 1]
     body = re.sub(r"//[^\n]*", "", body)                                  # 주석 속 id 는 제외
     exceptions = {k: patterns[v] for k, v in re.findall(r'"([^"]+)"\s*:\s*JOURNEY_STAT_PRIORITY_PATTERNS\.(\w+)', body)}
+    for k, pos in re.findall(r'"([^"]+)"\s*:\s*()\[\[', body):             # 12/04: 사이트가 패턴 이름 대신 배열을 직접 적는 예외(레이시 버터플라이 드림)
+        s2 = body.index("[", body.index(f'"{k}"'))
+        exceptions[k] = js_to_json(body[s2:_balanced(body, s2) + 1])
+    keys = re.findall(r'^\s*"([^"]+)"\s*:', body, flags=re.M)
+    missing = [k for k in keys if k not in exceptions]
+    if missing:                                                            # 못 읽은 예외를 조용히 일반 규칙으로 처리하지 않는다(검증이 잡도록 실패)
+        raise ValueError(f"스탯 우선순위 예외를 읽지 못함: {missing}")
     return patterns, exceptions
 
 
