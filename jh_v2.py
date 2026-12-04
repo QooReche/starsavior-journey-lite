@@ -25,6 +25,9 @@ V2_FILES = OrderedDict([("journeys", "journeys.json"), ("journey_items", "journe
                         ("journey_buffs", "journey_buffs.json"), ("potentials", "potentials.json")])
 V2_LOCALE = {"ko": "ko-KR", "en": "en-US"}
 GUARD_MIN_RATIO = 0.5
+# V2 사이트가 서비스 종료 예정(2026-12-04 사용자 확인)이라 마지막으로 받은 번들 시드(assets/seed/v2)를 최종본으로 고정한다.
+# True 면 네트워크 갱신을 하지 않고, 읽기는 번들 시드를 우선한다(예전 캐시가 최종본을 덮지 않게). 시드가 없을 때만 캐시를 쓴다.
+SNAPSHOT_ONLY = True
 
 STAT_NAMES = {
     "ko": {"JST_POWER": "힘", "JST_HEALTH": "체력", "JST_ENDURANCE": "인내", "JST_FOCUS": "집중", "JST_PROTECT": "보호"},
@@ -141,11 +144,15 @@ class V2Store:
         나머지 파일이 없으면 빈 리스트로 대체. 시드는 메모리로만 읽는다(캐시/meta 생성 없음)."""
         out, self.seed_used = {}, False
         for name in V2_FILES:
-            data = self._read_valid(self._path(name), name)
-            if data is None:
-                data = self._seed_data(name)
-                if data is not None:
-                    self.seed_used = True
+            data = self._seed_data(name) if SNAPSHOT_ONLY else None
+            if data is not None:
+                self.seed_used = True
+            else:
+                data = self._read_valid(self._path(name), name)
+                if data is None:
+                    data = self._seed_data(name)
+                    if data is not None:
+                        self.seed_used = True
             out[name] = data if data is not None else ({} if name == "journeys" else [])
         return out if out["journeys"] else None
 
@@ -155,6 +162,8 @@ class V2Store:
 
     def update(self, manual=False):
         """-> jh_db.UpdateResult. 예외를 밖으로 내지 않는다. 실패는 지수 backoff(jh_net) 로 meta 에 저장."""
+        if SNAPSHOT_ONLY:
+            return jh_db.UpdateResult("snapshot", False, "V2: 서비스 종료로 고정 스냅샷 사용 (갱신 안 함)")
         now = self.clock()
         have = self.has_cache()
         retry = self.retry_at()

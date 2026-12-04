@@ -1176,6 +1176,54 @@
     "image": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp"
   },
   {
+    "id": 391,
+    "group": 39,
+    "name": {
+      "ko-KR": "경쾌한 발걸음",
+      "en-US": "Lively Footsteps",
+      "ja-JP": "軽快な足取り",
+      "zh-TW": "輕快步伐",
+      "zh-CN": "轻快步伐"
+    },
+    "desc": {
+      "ko-KR": "춤을 추며 자신도 모르게 즐거운 시간을 보냈습니다. 훈련 중 획득하는 힘이 증가합니다.",
+      "en-US": "Without realizing it, you had a wonderful time dancing. Strength gained during training increases.",
+      "ja-JP": "踊りながら、思わず楽しい時間を過ごしました。トレーニング中に獲得する力が上がります。",
+      "zh-TW": "隨著舞步翩然起舞，不知不覺度過了一段歡樂時光。訓練中獲得的力量增加。",
+      "zh-CN": "随着舞步翩然起舞，不知不觉度过了一段欢乐时光。训练中获得的力量增加。"
+    },
+    "type": "JBT_POWER_TRAINING_UP",
+    "value": 700,
+    "turn": 0,
+    "isBuff": true,
+    "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp",
+    "image": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp"
+  },
+  {
+    "id": 400,
+    "group": 40,
+    "name": {
+      "ko-KR": "찰나의 행복",
+      "en-US": "Fleeting Happiness",
+      "ja-JP": "刹那の幸福",
+      "zh-TW": "片刻的幸福",
+      "zh-CN": "片刻的幸福"
+    },
+    "desc": {
+      "ko-KR": "소중한 사람과 함께한 평범한 시간을 떠올리며 작은 행복을 느꼈습니다. 힘 훈련 경험치 획득량이 증가합니다.",
+      "en-US": "Thinking back on everyday moments with someone you cherish brought you a little happiness. Strength training EXP gained increases.",
+      "ja-JP": "大切な人と共に過ごした平穏な時間を思い浮かべながら、小さな幸福を感じました。力トレーニングの経験値獲得量が上がります。",
+      "zh-TW": "回憶起與珍視之人共度的平凡日常，心中泛起一絲小小的幸福。力量訓練經驗值獲得量增加。",
+      "zh-CN": "回忆起与珍视之人共度的平凡日常，心中泛起一丝小小的幸福。力量训练经验值获得量增加。"
+    },
+    "type": "JBT_POWER_TRAINING_EXP_UP",
+    "value": 1000,
+    "turn": 8,
+    "isBuff": true,
+    "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp",
+    "image": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp"
+  },
+  {
     "id": 400011,
     "group": 40001,
     "name": {

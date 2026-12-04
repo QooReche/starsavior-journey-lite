@@ -2491,7 +2491,7 @@
       "name": {
         "ko": "날렵한 자세",
         "en": "Agile Stance",
-        "ja": ""
+        "ja": "鋭い姿勢"
       },
       "description": {
         "ko": "특수기 타격 후 자신의 행동 게이지를 20% 증가시킵니다. 해당 효과는 단일 공격 이외의 스킬로는 발생하지 않으며 1턴에 1번만 발생합니다.",
@@ -2577,6 +2577,171 @@
           "stats": []
         }
       ]
+    },
+    {
+      "id": 11014,
+      "strId": "POTEN_PASSIVE_11014",
+      "type": "특수 잠재력",
+      "unitId": 1014,
+      "class": "",
+      "name": {
+        "ko": "나비의 자장가",
+        "en": "Butterfly's Lullaby",
+        "ja": "蝶のララバイ"
+      },
+      "description": {
+        "ko": "공격이 아닌 스킬 사용 후 자신에게 3턴 간 달콤한 꿈(해제불가)을 발생시키고 노바 포스를 2 획득합니다.",
+        "en": "After using a non-attack skill, grants self Sweet Dream (Undispellable) for 3 turns, then gains 2 Nova Force.",
+        "ja": "攻撃ではないスキルの使用後、自身に甘い夢(解除不可)を3ターン付与し、ノヴァフォースを2獲得する。"
+      },
+      "icon": "./data/arcana-assets/potentials/11014.webp",
+      "background": "./data/arcana-assets/potential-backgrounds/blue.webp",
+      "levels": [
+        {
+          "level": 1,
+          "description": {
+            "ko": "공격이 아닌 스킬 사용 후 자신에게 3턴 간 달콤한 꿈(해제불가)을 발생시키고 노바 포스를 2 획득합니다.",
+            "en": "After using a non-attack skill, grants self Sweet Dream (Undispellable) for 3 turns, then gains 2 Nova Force.",
+            "ja": "攻撃ではないスキルの使用後、自身に甘い夢(解除不可)を3ターン付与し、ノヴァフォースを2獲得する。"
+          },
+          "requiredPotentialPoints": 200,
+          "bondPointCheck": true,
+          "stats": []
+        }
+      ],
+      "buffs": [
+        {
+          "strId": "POTEN_PASSIVE_110141",
+          "type": "buff",
+          "name": {
+            "ko": "달콤한 꿈(해제불가)",
+            "en": "Sweet Dream (Undispellable)",
+            "ja": "甘い夢(解除不可)"
+          },
+          "description": {
+            "ko": "강인도 피해가 1 증가합니다.",
+            "en": "Increases Toughness DMG by 1.",
+            "ja": "強靭度ダメージが1上がる。"
+          },
+          "icon": "./data/arcana-assets/status/buff_poten_passive_110141.webp"
+        }
+      ]
+    },
+    {
+      "id": 35004,
+      "strId": "ESPR_SKILLED_ACCELERATION",
+      "type": "특수 잠재력",
+      "class": "서포터",
+      "name": {
+        "ko": "숙련 가속",
+        "en": "Skilled Acceleration",
+        "ja": "熟練加速"
+      },
+      "description": {
+        "ko": "공격이 아닌 특수기 사용 후 자신의 속도가 4씩 증가합니다. 최대 5회 중첩됩니다.",
+        "en": "After using a non-attack Special Skill, increases self SPD by 4. Stacks up to 5 times.",
+        "ja": "攻撃ではない特殊スキル使用後、自身の速度が4上がる。この効果は最大5回までスタックできる。"
+      },
+      "icon": "./data/arcana-assets/potentials/35004.webp",
+      "background": "./data/arcana-assets/potential-backgrounds/blue.webp",
+      "levels": [
+        {
+          "level": 1,
+          "description": {
+            "ko": "공격이 아닌 특수기 사용 후 자신의 속도가 4씩 증가합니다. 최대 5회 중첩됩니다.",
+            "en": "After using a non-attack Special Skill, increases self SPD by 4. Stacks up to 5 times.",
+            "ja": "攻撃ではない特殊スキル使用後、自身の速度が4上がる。この効果は最大5回までスタックできる。"
+          }
+        }
+      ],
+      "source": "https://ss.espr.gg/ko/database/potentials/skilled-acceleration"
+    },
+    {
+      "id": 23038,
+      "strId": "ESPR_OVERWHELMING_ASSAULT",
+      "type": "특수 잠재력",
+      "class": "",
+      "name": {
+        "ko": "압도적인 공세",
+        "en": "Overwhelming Assault",
+        "ja": "圧倒的な攻勢"
+      },
+      "description": {
+        "ko": "공격력이 6% 증가하고 치명타 피해가 6% 증가합니다.",
+        "en": "Increases ATK by 6% and self CRIT DMG by 6%.",
+        "ja": "攻撃力が6%上がり、会心ダメージが6%上がる。"
+      },
+      "icon": "./data/arcana-assets/potentials/23038.webp",
+      "background": "./data/arcana-assets/potential-backgrounds/special.webp",
+      "levels": [
+        {
+          "level": 1,
+          "description": {
+            "ko": "공격력이 6% 증가하고 치명타 피해가 6% 증가합니다.",
+            "en": "Increases ATK by 6% and self CRIT DMG by 6%.",
+            "ja": "攻撃力が6%上がり、会心ダメージが6%上がる。"
+          }
+        }
+      ],
+      "source": "https://ss.espr.gg/ko/database/potentials/overwhelming-assault"
+    },
+    {
+      "id": 25004,
+      "strId": "ESPR_ENDLESS_TERMINUS",
+      "type": "특수 잠재력",
+      "class": "",
+      "name": {
+        "ko": "끝없는 종착점",
+        "en": "Endless Terminus",
+        "ja": "果てしない終着点"
+      },
+      "description": {
+        "ko": "강인도가 격파된 대상을 타격 후 자신의 공격력이 5%씩 증가합니다. 최대 5회 중첩됩니다.",
+        "en": "After attacking a target in Toughness Break, increases self ATK by 5%. Stacks up to 5 times.",
+        "ja": "強靭度が撃破された対象を攻撃した後、自身の攻撃力が5％ずつ上がる。この効果は最大5回までスタックできる。"
+      },
+      "icon": "./data/arcana-assets/potentials/25004.webp",
+      "background": "./data/arcana-assets/potential-backgrounds/blue.webp",
+      "levels": [
+        {
+          "level": 1,
+          "description": {
+            "ko": "강인도가 격파된 대상을 타격 후 자신의 공격력이 5%씩 증가합니다. 최대 5회 중첩됩니다.",
+            "en": "After attacking a target in Toughness Break, increases self ATK by 5%. Stacks up to 5 times.",
+            "ja": "強靭度が撃破された対象を攻撃した後、自身の攻撃力が5％ずつ上がる。この効果は最大5回までスタックできる。"
+          }
+        }
+      ],
+      "source": "https://ss.espr.gg/ko/database/potentials/endless-terminus"
+    },
+    {
+      "id": 11064,
+      "strId": "POTEN_PASSIVE_11064",
+      "type": "특수 잠재력",
+      "class": "",
+      "name": {
+        "ko": "멈추지 않는 펜",
+        "en": "Unstoppable Pen",
+        "ja": "止まらないペン"
+      },
+      "description": {
+        "ko": "공격력이 15% 증가합니다. 궁극기 사용 후 궁극기 피해량이 10%씩 증가하며 최대 3회 중첩됩니다.",
+        "en": "Increases ATK by 15%. Increases Ultimate Skill DMG by 10% after using an Ultimate Skill. Stacks up to 3 times.",
+        "ja": "攻撃力が15％上がる。究極スキル使用後、究極スキルのダメージが10％ずつ上がる。この効果は最大3回までスタックできる。"
+      },
+      "icon": "./data/arcana-assets/potentials/11064.webp",
+      "background": "./data/arcana-assets/potential-backgrounds/blue.webp",
+      "levels": [
+        {
+          "level": 1,
+          "description": {
+            "ko": "공격력이 15% 증가합니다. 궁극기 사용 후 궁극기 피해량이 10%씩 증가하며 최대 3회 중첩됩니다.",
+            "en": "Increases ATK by 15%. Increases Ultimate Skill DMG by 10% after using an Ultimate Skill. Stacks up to 3 times.",
+            "ja": "攻撃力が15％上がる。究極スキル使用後、究極スキルのダメージが10％ずつ上がる。この効果は最大3回までスタックできる。"
+          }
+        }
+      ],
+      "source": "https://ss.espr.gg/ko/database/potentials/unstoppable-pen"
     }
   ],
   "journeyBuffs": [
@@ -6078,6 +6243,521 @@
                       "ja": "忍耐"
                     },
                     "icon": "./data/arcana-assets/status/endurance.webp"
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7101401,
+      "name": {
+        "ko": "수마의 나들이",
+        "en": "When Slumber Comes Calling",
+        "ja": "睡魔のお出かけ"
+      },
+      "character": {
+        "ko": "세이라",
+        "en": "Seira",
+        "ja": "セイラ"
+      },
+      "rarity": "SSR",
+      "mainStat": {
+        "ko": "체력",
+        "en": "Vitality",
+        "ja": "体力"
+      },
+      "assists": [
+        {
+          "ko": "특수 효과",
+          "en": "Special Effect",
+          "ja": "特殊効果"
+        },
+        {
+          "ko": "구원자",
+          "en": "Savior",
+          "ja": "救援者"
+        }
+      ],
+      "image": "./data/arcana-assets/cards/7101401.webp",
+      "mainStatIcon": "./data/arcana-assets/status/health.webp",
+      "specialPotentialId": 11014,
+      "uniqueEffect": {
+        "name": {
+          "ko": "푸른 나비의 꿈",
+          "en": "Blue Butterfly's Dream",
+          "ja": "青い蝶の夢"
+        },
+        "description": {
+          "ko": "인연 포인트 40 이상일 때 추가 체력 능력치 획득 +1",
+          "en": "When Bond Points are at 40 or higher Additional Vitality Stat Gain +1",
+          "ja": "絆ポイントが40以上の場合 追加体力ステータス獲得 +1"
+        },
+        "unlockLevel": 35,
+        "promotePerLevel": 1,
+        "uniqueType": "UPAT_ARCANA_POINT",
+        "uniqueConditionValue": 40,
+        "activeType": "PT_TRAINNING",
+        "valueType": {
+          "ko": "추가 체력 능력치 획득",
+          "en": "Additional Vitality Stat Gain",
+          "ja": "追加体力ステータス獲得"
+        },
+        "valueInt": 1,
+        "valueRate": 0,
+        "valueIntPerPromote": 0,
+        "valueRatePerPromote": 0
+      },
+      "effects": {
+        "journeyStart": [
+          {
+            "unlockLevel": 20,
+            "promotePerLevel": 10,
+            "activeType": "PT_JOURNEY_START",
+            "valueType": {
+              "ko": "힘",
+              "en": "Strength",
+              "ja": "力"
+            },
+            "isRate": false,
+            "valueInt": 6,
+            "valueRate": 0,
+            "valueIntPerPromote": 1,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 7,
+                "display": "7"
+              },
+              "40": {
+                "value": 8,
+                "display": "8"
+              },
+              "45": {
+                "value": 8,
+                "display": "8"
+              },
+              "50": {
+                "value": 9,
+                "display": "9"
+              }
+            }
+          },
+          {
+            "unlockLevel": 20,
+            "promotePerLevel": 5,
+            "activeType": "PT_JOURNEY_START",
+            "valueType": {
+              "ko": "잠재력 포인트 증가",
+              "en": "Potential Points Gain",
+              "ja": "潜在力ポイント増加"
+            },
+            "isRate": false,
+            "valueInt": 8,
+            "valueRate": 0,
+            "valueIntPerPromote": 1,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 11,
+                "display": "11"
+              },
+              "40": {
+                "value": 12,
+                "display": "12"
+              },
+              "45": {
+                "value": 13,
+                "display": "13"
+              },
+              "50": {
+                "value": 14,
+                "display": "14"
+              }
+            }
+          },
+          {
+            "unlockLevel": 35,
+            "promotePerLevel": 5,
+            "activeType": "PT_JOURNEY_START",
+            "valueType": {
+              "ko": "인연 포인트 증가",
+              "en": "Bond Points Gain",
+              "ja": "絆ポイント増加"
+            },
+            "isRate": false,
+            "valueInt": 3,
+            "valueRate": 0,
+            "valueIntPerPromote": 3,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 3,
+                "display": "3"
+              },
+              "40": {
+                "value": 6,
+                "display": "6"
+              },
+              "45": {
+                "value": 9,
+                "display": "9"
+              },
+              "50": {
+                "value": 12,
+                "display": "12"
+              }
+            }
+          }
+        ],
+        "training": [
+          {
+            "unlockLevel": 25,
+            "promotePerLevel": 20,
+            "activeType": "PT_TRAINNING",
+            "valueType": {
+              "ko": "추가 인내 능력치 획득",
+              "en": "Additional Endurance Stat Gain",
+              "ja": "追加忍耐ステータス獲得"
+            },
+            "isRate": false,
+            "valueInt": 1,
+            "valueRate": 0,
+            "valueIntPerPromote": 1,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 1,
+                "display": "1"
+              },
+              "40": {
+                "value": 1,
+                "display": "1"
+              },
+              "45": {
+                "value": 2,
+                "display": "2"
+              },
+              "50": {
+                "value": 2,
+                "display": "2"
+              }
+            }
+          },
+          {
+            "unlockLevel": 1,
+            "promotePerLevel": 1,
+            "activeType": "PT_TRAINNING",
+            "valueType": {
+              "ko": "훈련 효과 상승",
+              "en": "Training Effectiveness",
+              "ja": "トレーニングの効果上昇"
+            },
+            "isRate": true,
+            "valueInt": 0,
+            "valueRate": 800,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 12,
+            "values": {
+              "35": {
+                "value": 1208,
+                "display": "12.08%"
+              },
+              "40": {
+                "value": 1268,
+                "display": "12.68%"
+              },
+              "45": {
+                "value": 1328,
+                "display": "13.28%"
+              },
+              "50": {
+                "value": 1388,
+                "display": "13.88%"
+              }
+            }
+          }
+        ],
+        "telepathy": [
+          {
+            "unlockLevel": 10,
+            "promotePerLevel": 2,
+            "activeType": "PT_TRAINNING_TAG",
+            "valueType": {
+              "ko": "감응 훈련 발생 확률 상승",
+              "en": "Sensory Training Chance",
+              "ja": "感応トレーニングの発生率の上昇"
+            },
+            "isRate": false,
+            "valueInt": 200,
+            "valueRate": 0,
+            "valueIntPerPromote": 5,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 260,
+                "display": "260"
+              },
+              "40": {
+                "value": 275,
+                "display": "275"
+              },
+              "45": {
+                "value": 285,
+                "display": "285"
+              },
+              "50": {
+                "value": 300,
+                "display": "300"
+              }
+            }
+          },
+          {
+            "unlockLevel": 1,
+            "promotePerLevel": 1,
+            "activeType": "PT_TRAINNING_TAG",
+            "valueType": {
+              "ko": "초감응 훈련 효과 상승",
+              "en": "Super Sensory Training Effectiveness",
+              "ja": "超感応トレーニングの効果上昇"
+            },
+            "isRate": true,
+            "valueInt": 0,
+            "valueRate": 1200,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 22,
+            "values": {
+              "35": {
+                "value": 1948,
+                "display": "19.48%"
+              },
+              "40": {
+                "value": 2058,
+                "display": "20.58%"
+              },
+              "45": {
+                "value": 2168,
+                "display": "21.68%"
+              },
+              "50": {
+                "value": 2278,
+                "display": "22.78%"
+              }
+            }
+          }
+        ],
+        "supportQuest": []
+      },
+      "events": [
+        {
+          "id": 710140101,
+          "name": {
+            "ko": "가위",
+            "en": "Sleep Paralysis",
+            "ja": "金縛り"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "",
+                "en": "",
+                "ja": ""
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAMINA",
+                    "min": 10,
+                    "max": 10
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_POTEN_POINT",
+                    "min": 10,
+                    "max": 10
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "min": 1,
+                    "max": 1,
+                    "rewardId": 21005
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        },
+        {
+          "id": 710140102,
+          "name": {
+            "ko": "꿈보다 해몽",
+            "en": "A Dream Is What You Make of It",
+            "ja": "夢は感じるもの"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "",
+                "en": "",
+                "ja": ""
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 15,
+                    "max": 15,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 8,
+                    "max": 8,
+                    "rewardStat": "JST_ENDURANCE",
+                    "statName": {
+                      "ko": "인내",
+                      "en": "Endurance",
+                      "ja": "忍耐"
+                    },
+                    "icon": "./data/arcana-assets/status/endurance.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "min": 1,
+                    "max": 1,
+                    "rewardId": 20006
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_POTEN_POINT",
+                    "min": 10,
+                    "max": 10
+                  }
+                ]
+              ],
+              "failureRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 15,
+                    "max": 15,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 8,
+                    "max": 8,
+                    "rewardStat": "JST_ENDURANCE",
+                    "statName": {
+                      "ko": "인내",
+                      "en": "Endurance",
+                      "ja": "忍耐"
+                    },
+                    "icon": "./data/arcana-assets/status/endurance.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "min": 1,
+                    "max": 1,
+                    "rewardId": 20006
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": 710140103,
+          "name": {
+            "ko": "고양이의 꿈",
+            "en": "A Cat's Dream",
+            "ja": "猫の夢"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "",
+                "en": "",
+                "ja": ""
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 10,
+                    "max": 10,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 5,
+                    "max": 5,
+                    "rewardStat": "JST_POWER",
+                    "statName": {
+                      "ko": "힘",
+                      "en": "Strength",
+                      "ja": "力"
+                    },
+                    "icon": "./data/arcana-assets/status/power.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAMINA",
+                    "min": 10,
+                    "max": 10
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "min": 1,
+                    "max": 1,
+                    "rewardId": 21004
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "min": 1,
+                    "max": 1,
+                    "rewardId": 11014
                   }
                 ]
               ],
@@ -32402,18 +33082,18 @@
       "name": {
         "ko": "탐닉자의 유흥거리",
         "en": "A Hedonist's Diversion",
-        "ja": ""
+        "ja": "享楽者の慰み"
       },
       "character": {
         "ko": "프로페서M",
         "en": "Professor M",
-        "ja": ""
+        "ja": "プロフェッサーM"
       },
       "rarity": "SSR",
       "mainStat": {
         "ko": "인내",
         "en": "",
-        "ja": ""
+        "ja": "忍耐"
       },
       "assists": [
         {
@@ -32424,12 +33104,12 @@
         {
           "ko": "특수 효과",
           "en": "",
-          "ja": ""
+          "ja": "特殊効果"
         },
         {
           "ko": "레인저",
           "en": "",
-          "ja": ""
+          "ja": "レンジャー"
         }
       ],
       "image": "./data/arcana-assets/cards/7103901.webp",
@@ -32438,12 +33118,12 @@
         "name": {
           "ko": "차가운 이해",
           "en": "Cold Understanding",
-          "ja": ""
+          "ja": "冷たい理解"
         },
         "description": {
           "ko": "인내 포인트 40 이상일 때 추가 인내치 획득 +1",
           "en": "",
-          "ja": ""
+          "ja": "絆ポイントが40以上の場合 追加忍耐ステータス獲得 +1"
         },
         "unlockLevel": 35
       },
@@ -32453,7 +33133,7 @@
             "valueType": {
               "ko": "인연 포인트 증가",
               "en": "",
-              "ja": ""
+              "ja": "絆ポイント増加"
             },
             "values": {
               "35": {
@@ -32480,7 +33160,7 @@
             "valueType": {
               "ko": "추가 인내 능력치 획득",
               "en": "",
-              "ja": ""
+              "ja": "追加忍耐ステータス獲得"
             },
             "values": {
               "35": {
@@ -32505,7 +33185,7 @@
             "valueType": {
               "ko": "훈련 효과 상승",
               "en": "",
-              "ja": ""
+              "ja": "トレーニングの効果上昇"
             },
             "values": {
               "35": {
@@ -32530,7 +33210,7 @@
             "valueType": {
               "ko": "컨디션 효과 상승",
               "en": "",
-              "ja": ""
+              "ja": "コンディション効果上昇"
             },
             "values": {
               "35": {
@@ -32557,7 +33237,7 @@
             "valueType": {
               "ko": "감응 훈련 발생 확률 상승",
               "en": "",
-              "ja": ""
+              "ja": "感応トレーニングの発生率の上昇"
             },
             "values": {
               "35": {
@@ -32582,7 +33262,7 @@
             "valueType": {
               "ko": "초감응 훈련 효과 상승",
               "en": "",
-              "ja": ""
+              "ja": "超感応トレーニングの効果上昇"
             },
             "values": {
               "35": {
@@ -32618,14 +33298,14 @@
           "name": {
             "ko": "인기 강좌의 비결",
             "en": "",
-            "ja": ""
+            "ja": "人気講座の秘訣"
           },
           "choices": [
             {
               "name": {
                 "ko": "강의 주제의 문제가 아닐까?",
                 "en": "",
-                "ja": ""
+                "ja": "講義のテーマに問題があるんじゃないかな？"
               },
               "successRewards": [
                 [
@@ -32661,7 +33341,7 @@
               "name": {
                 "ko": "강의 방식의 문제가 아닐까?",
                 "en": "",
-                "ja": ""
+                "ja": "講義のやり方に問題があるんじゃないかな？"
               },
               "successRewards": [
                 [
@@ -32681,14 +33361,14 @@
           "name": {
             "ko": "십자말풀이",
             "en": "",
-            "ja": ""
+            "ja": "クロスワード"
           },
           "choices": [
             {
               "name": {
                 "ko": "그웬에게 준다.",
                 "en": "",
-                "ja": ""
+                "ja": "グウェンに渡す。"
               },
               "successRewards": [
                 [
@@ -32732,7 +33412,7 @@
               "name": {
                 "ko": "교수에게 준다.",
                 "en": "",
-                "ja": ""
+                "ja": "教授に渡す。"
               },
               "successRewards": [
                 [
@@ -32778,14 +33458,14 @@
           "name": {
             "ko": "분홍색 연구",
             "en": "",
-            "ja": ""
+            "ja": "桃色の研究"
           },
           "choices": [
             {
               "name": {
                 "ko": "미래를 아는 예언자",
                 "en": "",
-                "ja": ""
+                "ja": "桃色の研究：未来を知る予言者"
               },
               "successRewards": [
                 [
@@ -32823,7 +33503,7 @@
               "name": {
                 "ko": "모노리스 교단의 성녀",
                 "en": "",
-                "ja": ""
+                "ja": "桃色の研究：モノリス教団の聖女"
               },
               "successRewards": [
                 [
@@ -32871,7 +33551,7 @@
           "name": {
             "ko": "날렵한 자세",
             "en": "Agile Stance",
-            "ja": ""
+            "ja": "鋭い姿勢"
           },
           "description": {
             "ko": "특수기 타격 후 자신의 행동 게이지를 20% 증가시킵니다. 해당 효과는 단일 공격 이외의 스킬로는 발생하지 않으며 1턴에 1번만 발생합니다.",
@@ -33888,6 +34568,1956 @@
           ]
         }
       ]
+    },
+    {
+      "id": 7105901,
+      "name": {
+        "ko": "가혹한 시련",
+        "en": "Maid for Hardship",
+        "ja": "過酷な試練"
+      },
+      "character": {
+        "ko": "세레스",
+        "en": "Ceres",
+        "ja": "セレス"
+      },
+      "rarity": "SSR",
+      "mainStat": {
+        "ko": "체력",
+        "en": "Vitality",
+        "ja": "体力"
+      },
+      "assists": [
+        {
+          "ko": "속도",
+          "en": "SPD",
+          "ja": "速度"
+        },
+        {
+          "ko": "서포터",
+          "en": "Supporter",
+          "ja": "サポーター"
+        }
+      ],
+      "image": "./data/arcana-assets/cards/7105901.webp",
+      "mainStatIcon": "./data/arcana-assets/status/health.webp",
+      "specialPotentialId": 35004,
+      "uniqueEffect": {
+        "name": {
+          "ko": "메이드의 의욕",
+          "en": "A Maid's Motivation",
+          "ja": "メイドの意欲"
+        },
+        "description": {
+          "ko": "인연 포인트 30 이상일 때 컨디션 효과 상승 +5.00%",
+          "en": "When Bond Points are at 30 or higher Condition Effect Increase +5.00%",
+          "ja": "絆ポイントが30以上の場合 コンディション効果上昇 +5.00%"
+        },
+        "unlockLevel": 35
+      },
+      "effects": {
+        "journeyStart": [
+          {
+            "unlockLevel": 35,
+            "promotePerLevel": 5,
+            "valueType": {
+              "ko": "체력",
+              "en": "Vitality",
+              "ja": "体力"
+            },
+            "isRate": false,
+            "valueInt": 3,
+            "valueRate": 0,
+            "valueIntPerPromote": 3,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 3,
+                "display": "3"
+              },
+              "40": {
+                "value": 6,
+                "display": "6"
+              },
+              "45": {
+                "value": 9,
+                "display": "9"
+              },
+              "50": {
+                "value": 12,
+                "display": "12"
+              }
+            }
+          },
+          {
+            "unlockLevel": 10,
+            "promotePerLevel": 10,
+            "valueType": {
+              "ko": "인연 포인트 증가",
+              "en": "Bond Points Gain",
+              "ja": "絆ポイント増加"
+            },
+            "isRate": false,
+            "valueInt": 7,
+            "valueRate": 0,
+            "valueIntPerPromote": 1,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 9,
+                "display": "9"
+              },
+              "40": {
+                "value": 10,
+                "display": "10"
+              },
+              "45": {
+                "value": 10,
+                "display": "10"
+              },
+              "50": {
+                "value": 11,
+                "display": "11"
+              }
+            }
+          }
+        ],
+        "training": [
+          {
+            "unlockLevel": 10,
+            "promotePerLevel": 20,
+            "valueType": {
+              "ko": "추가 체력 능력치 획득",
+              "en": "Additional Vitality Stat Gain",
+              "ja": "追加体力ステータス獲得"
+            },
+            "isRate": false,
+            "valueInt": 1,
+            "valueRate": 0,
+            "valueIntPerPromote": 1,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 2,
+                "display": "2"
+              },
+              "40": {
+                "value": 2,
+                "display": "2"
+              },
+              "45": {
+                "value": 2,
+                "display": "2"
+              },
+              "50": {
+                "value": 3,
+                "display": "3"
+              }
+            }
+          },
+          {
+            "unlockLevel": 1,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "훈련 효과 상승",
+              "en": "Training Effectiveness",
+              "ja": "トレーニングの効果上昇"
+            },
+            "isRate": true,
+            "valueInt": 0,
+            "valueRate": 1000,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 16,
+            "values": {
+              "35": {
+                "value": 1544,
+                "display": "15.44%"
+              },
+              "40": {
+                "value": 1624,
+                "display": "16.24%"
+              },
+              "45": {
+                "value": 1704,
+                "display": "17.04%"
+              },
+              "50": {
+                "value": 1784,
+                "display": "17.84%"
+              }
+            }
+          }
+        ],
+        "telepathy": [
+          {
+            "unlockLevel": 20,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "감응 훈련 발생 확률 상승",
+              "en": "Sensory Training Chance",
+              "ja": "感応トレーニングの発生率の上昇"
+            },
+            "isRate": false,
+            "valueInt": 250,
+            "valueRate": 0,
+            "valueIntPerPromote": 5,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 325,
+                "display": "325"
+              },
+              "40": {
+                "value": 350,
+                "display": "350"
+              },
+              "45": {
+                "value": 375,
+                "display": "375"
+              },
+              "50": {
+                "value": 400,
+                "display": "400"
+              }
+            }
+          },
+          {
+            "unlockLevel": 1,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "초감응 훈련 효과 상승",
+              "en": "Super Sensory Training Effectiveness",
+              "ja": "超感応トレーニングの効果上昇"
+            },
+            "isRate": true,
+            "valueInt": 0,
+            "valueRate": 1400,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 24,
+            "values": {
+              "35": {
+                "value": 2216,
+                "display": "22.16%"
+              },
+              "40": {
+                "value": 2336,
+                "display": "23.36%"
+              },
+              "45": {
+                "value": 2456,
+                "display": "24.56%"
+              },
+              "50": {
+                "value": 2576,
+                "display": "25.76%"
+              }
+            }
+          }
+        ],
+        "supportQuest": []
+      },
+      "events": [
+        {
+          "name": {
+            "ko": "힘을 원하는가",
+            "en": "Do You Seek Power?",
+            "ja": "力を得たいか"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "",
+                "en": "",
+                "ja": ""
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 5,
+                    "max": 5,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 5,
+                    "max": 5,
+                    "rewardStat": "JST_ENDURANCE",
+                    "statName": {
+                      "ko": "인내",
+                      "en": "Endurance",
+                      "ja": "忍耐"
+                    },
+                    "icon": "./data/arcana-assets/status/endurance.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_CONDITION",
+                    "min": 1,
+                    "max": 1
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 21004,
+                    "min": 1,
+                    "max": 1
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        },
+        {
+          "name": {
+            "ko": "기준의 차이",
+            "en": "Different Standards",
+            "ja": "基準の違い"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "",
+                "en": "",
+                "ja": ""
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 12,
+                    "max": 12,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 8,
+                    "max": 8,
+                    "rewardStat": "JST_ENDURANCE",
+                    "statName": {
+                      "ko": "인내",
+                      "en": "Endurance",
+                      "ja": "忍耐"
+                    },
+                    "icon": "./data/arcana-assets/status/endurance.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAMINA",
+                    "min": 10,
+                    "max": 10
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        },
+        {
+          "name": {
+            "ko": "메이드의 온기",
+            "en": "A Maid's Warmth",
+            "ja": "メイドの温もり"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "괜찮아. 이젠 나 혼자 있어도 돼.",
+                "en": "Look, it's okay. I'll be fine on my own now.",
+                "ja": "大丈夫。もう一人でも平気だよ。"
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 12,
+                    "max": 12,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 8,
+                    "max": 8,
+                    "rewardStat": "JST_ENDURANCE",
+                    "statName": {
+                      "ko": "인내",
+                      "en": "Endurance",
+                      "ja": "忍耐"
+                    },
+                    "icon": "./data/arcana-assets/status/endurance.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 35004,
+                    "min": 1,
+                    "max": 1
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 21002,
+                    "min": 1,
+                    "max": 1
+                  }
+                ]
+              ],
+              "failureRewards": []
+            },
+            {
+              "name": {
+                "ko": "응. 고마워.",
+                "en": "Yeah. Thanks.",
+                "ja": "うん、ありがとう。"
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 8,
+                    "max": 8,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 12,
+                    "max": 12,
+                    "rewardStat": "JST_ENDURANCE",
+                    "statName": {
+                      "ko": "인내",
+                      "en": "Endurance",
+                      "ja": "忍耐"
+                    },
+                    "icon": "./data/arcana-assets/status/endurance.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 35004,
+                    "min": 1,
+                    "max": 1
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 21003,
+                    "min": 1,
+                    "max": 1
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        }
+      ],
+      "source": "https://ss.espr.gg/ko/database/arcanas/maid-for-hardship",
+      "capturedAt": "2026-10-29T03:33:03.796Z"
+    },
+    {
+      "id": 7102001,
+      "name": {
+        "ko": "끝나지 않는 춤",
+        "en": "Never Ending Dance",
+        "ja": "果てしない舞"
+      },
+      "character": {
+        "ko": "길레",
+        "en": "Gille",
+        "ja": "ギーレ"
+      },
+      "rarity": "SSR",
+      "mainStat": {
+        "ko": "힘",
+        "en": "Strength",
+        "ja": "力"
+      },
+      "assists": [
+        {
+          "ko": "공용",
+          "en": "Universal",
+          "ja": "共用"
+        }
+      ],
+      "image": "./data/arcana-assets/cards/7102001.webp",
+      "mainStatIcon": "./data/arcana-assets/status/power.webp",
+      "specialPotentialId": 23038,
+      "uniqueEffect": {
+        "name": {
+          "ko": "우아한 춤사위",
+          "en": "Graceful Steps",
+          "ja": "優雅な舞い踊り"
+        },
+        "description": {
+          "ko": "인연 포인트 40 이상일 때 추가 잠재력 포인트 획득 +2",
+          "en": "When Bond Points are at 40 or higher Additional Potential Points +2",
+          "ja": "絆ポイントが40以上の場合 追加潜在力ポイントの獲得 +2"
+        },
+        "unlockLevel": 35
+      },
+      "effects": {
+        "journeyStart": [
+          {
+            "unlockLevel": 20,
+            "promotePerLevel": 5,
+            "valueType": {
+              "ko": "인연 포인트 증가",
+              "en": "Bond Points Gain",
+              "ja": "絆ポイント増加"
+            },
+            "isRate": false,
+            "valueInt": 9,
+            "valueRate": 0,
+            "valueIntPerPromote": 1,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 12,
+                "display": "12"
+              },
+              "40": {
+                "value": 13,
+                "display": "13"
+              },
+              "45": {
+                "value": 14,
+                "display": "14"
+              },
+              "50": {
+                "value": 15,
+                "display": "15"
+              }
+            }
+          }
+        ],
+        "training": [
+          {
+            "unlockLevel": 1,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "훈련 효과 상승",
+              "en": "Training Effectiveness",
+              "ja": "トレーニングの効果上昇"
+            },
+            "isRate": true,
+            "valueInt": 0,
+            "valueRate": 1000,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 16,
+            "values": {
+              "35": {
+                "value": 1544,
+                "display": "15.44%"
+              },
+              "40": {
+                "value": 1624,
+                "display": "16.24%"
+              },
+              "45": {
+                "value": 1704,
+                "display": "17.04%"
+              },
+              "50": {
+                "value": 1784,
+                "display": "17.84%"
+              }
+            }
+          },
+          {
+            "unlockLevel": 15,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "컨디션 효과 상승",
+              "en": "Condition Effect Increase",
+              "ja": "コンディション効果上昇"
+            },
+            "isRate": true,
+            "valueInt": 0,
+            "valueRate": 400,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 18,
+            "values": {
+              "35": {
+                "value": 760,
+                "display": "7.60%"
+              },
+              "40": {
+                "value": 850,
+                "display": "8.50%"
+              },
+              "45": {
+                "value": 940,
+                "display": "9.40%"
+              },
+              "50": {
+                "value": 1030,
+                "display": "10.30%"
+              }
+            }
+          },
+          {
+            "unlockLevel": 35,
+            "promotePerLevel": 5,
+            "valueType": {
+              "ko": "추가 힘 능력치 획득",
+              "en": "Additional Strength Stat Gain",
+              "ja": "追加力ステータス獲得"
+            },
+            "isRate": false,
+            "valueInt": 1,
+            "valueRate": 0,
+            "valueIntPerPromote": 1,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 1,
+                "display": "1"
+              },
+              "40": {
+                "value": 2,
+                "display": "2"
+              },
+              "45": {
+                "value": 3,
+                "display": "3"
+              },
+              "50": {
+                "value": 4,
+                "display": "4"
+              }
+            }
+          }
+        ],
+        "telepathy": [
+          {
+            "unlockLevel": 1,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "초감응 훈련 효과 상승",
+              "en": "Super Sensory Training Effectiveness",
+              "ja": "超感応トレーニングの効果上昇"
+            },
+            "isRate": true,
+            "valueInt": 0,
+            "valueRate": 1400,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 24,
+            "values": {
+              "35": {
+                "value": 2216,
+                "display": "22.16%"
+              },
+              "40": {
+                "value": 2336,
+                "display": "23.36%"
+              },
+              "45": {
+                "value": 2456,
+                "display": "24.56%"
+              },
+              "50": {
+                "value": 2576,
+                "display": "25.76%"
+              }
+            }
+          },
+          {
+            "unlockLevel": 20,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "감응 훈련 발생 확률 상승",
+              "en": "Sensory Training Chance",
+              "ja": "感応トレーニングの発生率の上昇"
+            },
+            "isRate": false,
+            "valueInt": 250,
+            "valueRate": 0,
+            "valueIntPerPromote": 5,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 325,
+                "display": "325"
+              },
+              "40": {
+                "value": 350,
+                "display": "350"
+              },
+              "45": {
+                "value": 375,
+                "display": "375"
+              },
+              "50": {
+                "value": 400,
+                "display": "400"
+              }
+            }
+          }
+        ],
+        "supportQuest": []
+      },
+      "events": [
+        {
+          "name": {
+            "ko": "전설의 새를 찾아서 2",
+            "en": "In Search of the Legendary Bird 2",
+            "ja": "伝説の鳥を探して 2"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "",
+                "en": "",
+                "ja": ""
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 10,
+                    "max": 10,
+                    "rewardStat": "JST_POWER",
+                    "statName": {
+                      "ko": "힘",
+                      "en": "Strength",
+                      "ja": "力"
+                    },
+                    "icon": "./data/arcana-assets/status/power.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_CONDITION",
+                    "min": 1,
+                    "max": 1
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_JOURNEY_BUFF",
+                    "journeyBuffName": {
+                      "ko": "경쾌한 발걸음",
+                      "en": "Lively Footsteps",
+                      "ja": "軽快な足取り"
+                    }
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        },
+        {
+          "name": {
+            "ko": "스텝 바이 스텝",
+            "en": "Step by Step",
+            "ja": "ステップ・バイ・ステップ"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "",
+                "en": "",
+                "ja": ""
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 15,
+                    "max": 15,
+                    "rewardStat": "JST_POWER",
+                    "statName": {
+                      "ko": "힘",
+                      "en": "Strength",
+                      "ja": "力"
+                    },
+                    "icon": "./data/arcana-assets/status/power.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 10,
+                    "max": 10,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAMINA",
+                    "min": 10,
+                    "max": 10
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 20001,
+                    "min": 1,
+                    "max": 1
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        },
+        {
+          "name": {
+            "ko": "사라져도 남는 것",
+            "en": "What Remains When It's Gone",
+            "ja": "消えても残るもの"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "",
+                "en": "",
+                "ja": ""
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 8,
+                    "max": 8,
+                    "rewardStat": "JST_POWER",
+                    "statName": {
+                      "ko": "힘",
+                      "en": "Strength",
+                      "ja": "力"
+                    },
+                    "icon": "./data/arcana-assets/status/power.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 12,
+                    "max": 12,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 12,
+                    "max": 12,
+                    "rewardStat": "JST_ENDURANCE",
+                    "statName": {
+                      "ko": "인내",
+                      "en": "Endurance",
+                      "ja": "忍耐"
+                    },
+                    "icon": "./data/arcana-assets/status/endurance.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 21005,
+                    "min": 1,
+                    "max": 1
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 23038,
+                    "min": 1,
+                    "max": 1
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        }
+      ],
+      "source": "https://ss.espr.gg/ko/database/arcanas/never-ending-dance",
+      "capturedAt": "2026-11-12T03:31:31.588Z"
+    },
+    {
+      "id": 7106101,
+      "name": {
+        "ko": "빛바랜 꿈",
+        "en": "Faded Dream",
+        "ja": "色褪せた夢"
+      },
+      "character": {
+        "ko": "아세라",
+        "en": "Asherah",
+        "ja": "アセラ"
+      },
+      "rarity": "SSR",
+      "mainStat": {
+        "ko": "힘",
+        "en": "Strength",
+        "ja": "力"
+      },
+      "assists": [
+        {
+          "ko": "공용",
+          "en": "Universal",
+          "ja": "共用"
+        }
+      ],
+      "image": "./data/arcana-assets/cards/7106101.webp",
+      "mainStatIcon": "./data/arcana-assets/status/power.webp",
+      "specialPotentialId": 25004,
+      "uniqueEffect": {
+        "name": {
+          "ko": "소중한 일상",
+          "en": "Cherished Days",
+          "ja": "大切な日常"
+        },
+        "description": {
+          "ko": "인연 포인트 40 이상일 때 훈련 효과 상승 +8.00%",
+          "en": "When Bond Points are at 40 or higher Training Effectiveness +8.00%",
+          "ja": "絆ポイントが40以上の場合 トレーニングの効果上昇 +8.00%"
+        },
+        "unlockLevel": 35
+      },
+      "effects": {
+        "journeyStart": [
+          {
+            "unlockLevel": 25,
+            "promotePerLevel": 10,
+            "valueType": {
+              "ko": "힘",
+              "en": "Strength",
+              "ja": "力"
+            },
+            "isRate": false,
+            "valueInt": 5,
+            "valueRate": 0,
+            "valueIntPerPromote": 1,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 6,
+                "display": "6"
+              },
+              "40": {
+                "value": 6,
+                "display": "6"
+              },
+              "45": {
+                "value": 7,
+                "display": "7"
+              },
+              "50": {
+                "value": 7,
+                "display": "7"
+              }
+            }
+          },
+          {
+            "unlockLevel": 20,
+            "promotePerLevel": 5,
+            "valueType": {
+              "ko": "인연 포인트 증가",
+              "en": "Bond Points Gain",
+              "ja": "絆ポイント増加"
+            },
+            "isRate": false,
+            "valueInt": 9,
+            "valueRate": 0,
+            "valueIntPerPromote": 1,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 12,
+                "display": "12"
+              },
+              "40": {
+                "value": 13,
+                "display": "13"
+              },
+              "45": {
+                "value": 14,
+                "display": "14"
+              },
+              "50": {
+                "value": 15,
+                "display": "15"
+              }
+            }
+          }
+        ],
+        "training": [
+          {
+            "unlockLevel": 1,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "훈련 효과 상승",
+              "en": "Training Effectiveness",
+              "ja": "トレーニングの効果上昇"
+            },
+            "isRate": true,
+            "valueInt": 0,
+            "valueRate": 900,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 14,
+            "values": {
+              "35": {
+                "value": 1376,
+                "display": "13.76%"
+              },
+              "40": {
+                "value": 1446,
+                "display": "14.46%"
+              },
+              "45": {
+                "value": 1516,
+                "display": "15.16%"
+              },
+              "50": {
+                "value": 1586,
+                "display": "15.86%"
+              }
+            }
+          },
+          {
+            "unlockLevel": 10,
+            "promotePerLevel": 20,
+            "valueType": {
+              "ko": "추가 힘 능력치 획득",
+              "en": "Additional Strength Stat Gain",
+              "ja": "追加力ステータス獲得"
+            },
+            "isRate": false,
+            "valueInt": 1,
+            "valueRate": 0,
+            "valueIntPerPromote": 1,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 2,
+                "display": "2"
+              },
+              "40": {
+                "value": 2,
+                "display": "2"
+              },
+              "45": {
+                "value": 2,
+                "display": "2"
+              },
+              "50": {
+                "value": 3,
+                "display": "3"
+              }
+            }
+          }
+        ],
+        "telepathy": [
+          {
+            "unlockLevel": 1,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "초감응 훈련 효과 상승",
+              "en": "Super Sensory Training Effectiveness",
+              "ja": "超感応トレーニングの効果上昇"
+            },
+            "isRate": true,
+            "valueInt": 0,
+            "valueRate": 1400,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 24,
+            "values": {
+              "35": {
+                "value": 2216,
+                "display": "22.16%"
+              },
+              "40": {
+                "value": 2336,
+                "display": "23.36%"
+              },
+              "45": {
+                "value": 2456,
+                "display": "24.56%"
+              },
+              "50": {
+                "value": 2576,
+                "display": "25.76%"
+              }
+            }
+          },
+          {
+            "unlockLevel": 35,
+            "promotePerLevel": 5,
+            "valueType": {
+              "ko": "감응 훈련 발생 확률 상승",
+              "en": "Sensory Training Chance",
+              "ja": "感応トレーニングの発生率の上昇"
+            },
+            "isRate": false,
+            "valueInt": 95,
+            "valueRate": 0,
+            "valueIntPerPromote": 95,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 95,
+                "display": "95"
+              },
+              "40": {
+                "value": 190,
+                "display": "190"
+              },
+              "45": {
+                "value": 285,
+                "display": "285"
+              },
+              "50": {
+                "value": 380,
+                "display": "380"
+              }
+            }
+          }
+        ],
+        "supportQuest": []
+      },
+      "events": [
+        {
+          "name": {
+            "ko": "연극관람 2",
+            "en": "Watching the Play 2",
+            "ja": "演劇鑑賞 2"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "저 정도는 되어야 강해 보이지 않아?",
+                "en": "Doesn't that make him look strong?",
+                "ja": "あれくらい鍛えてないと、強そうに見えないんじゃないか？"
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 12,
+                    "max": 12,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_CONDITION",
+                    "min": 1,
+                    "max": 1
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_JOURNEY_BUFF",
+                    "journeyBuffName": {
+                      "ko": "찰나의 행복",
+                      "en": "Fleeting Happiness",
+                      "ja": "刹那の幸福"
+                    }
+                  }
+                ]
+              ],
+              "failureRewards": []
+            },
+            {
+              "name": {
+                "ko": "조금 과장되어 보이긴 해.",
+                "en": "It did look a little exaggerated.",
+                "ja": "少し大げさには見えるな。"
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 10,
+                    "max": 10,
+                    "rewardStat": "JST_POWER",
+                    "statName": {
+                      "ko": "힘",
+                      "en": "Strength",
+                      "ja": "力"
+                    },
+                    "icon": "./data/arcana-assets/status/power.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAMINA",
+                    "min": 10,
+                    "max": 10
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_JOURNEY_BUFF",
+                    "journeyBuffName": {
+                      "ko": "찰나의 행복",
+                      "en": "Fleeting Happiness",
+                      "ja": "刹那の幸福"
+                    }
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        },
+        {
+          "name": {
+            "ko": "다음",
+            "en": "Next",
+            "ja": "今度"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "다음에는 다른 메뉴도 먹어보자.",
+                "en": "Then we should try something else here next time.",
+                "ja": "今度は別のメニューも食べてみよう。"
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 10,
+                    "max": 10,
+                    "rewardStat": "JST_POWER",
+                    "statName": {
+                      "ko": "힘",
+                      "en": "Strength",
+                      "ja": "力"
+                    },
+                    "icon": "./data/arcana-assets/status/power.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 8,
+                    "max": 8,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 21001,
+                    "min": 1,
+                    "max": 1
+                  }
+                ]
+              ],
+              "failureRewards": []
+            },
+            {
+              "name": {
+                "ko": "다 먹고 디저트 먹으러 갈래?",
+                "en": "Wanna get dessert after?",
+                "ja": "食べ終わったら、デザートでもどうだ？"
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 8,
+                    "max": 8,
+                    "rewardStat": "JST_POWER",
+                    "statName": {
+                      "ko": "힘",
+                      "en": "Strength",
+                      "ja": "力"
+                    },
+                    "icon": "./data/arcana-assets/status/power.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 10,
+                    "max": 10,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 21005,
+                    "min": 1,
+                    "max": 1
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        },
+        {
+          "name": {
+            "ko": "편애",
+            "en": "Favoritism",
+            "ja": "偏愛"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "",
+                "en": "",
+                "ja": ""
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 15,
+                    "max": 15,
+                    "rewardStat": "JST_POWER",
+                    "statName": {
+                      "ko": "힘",
+                      "en": "Strength",
+                      "ja": "力"
+                    },
+                    "icon": "./data/arcana-assets/status/power.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 8,
+                    "max": 8,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 22001,
+                    "min": 1,
+                    "max": 1
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 25004,
+                    "min": 1,
+                    "max": 1
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        }
+      ],
+      "source": "https://ss.espr.gg/ko/database/arcanas/faded-dream",
+      "capturedAt": "2026-11-12T03:38:44.166Z"
+    },
+    {
+      "id": 7106401,
+      "name": {
+        "ko": "그대에게 헌사를",
+        "en": "A Tribute to You",
+        "ja": "其方に献辞を"
+      },
+      "character": {
+        "ko": "레이시",
+        "en": "Lacy",
+        "ja": "レイシー"
+      },
+      "rarity": "SSR",
+      "mainStat": {
+        "ko": "힘",
+        "en": "Strength",
+        "ja": "力"
+      },
+      "assists": [
+        {
+          "ko": "공격력",
+          "en": "ATK",
+          "ja": "攻撃力"
+        },
+        {
+          "ko": "구원자",
+          "en": "Savior",
+          "ja": "救援者"
+        }
+      ],
+      "image": "./data/arcana-assets/cards/7106401.webp",
+      "mainStatIcon": "./data/arcana-assets/status/power.webp",
+      "specialPotentialId": 11064,
+      "uniqueEffect": {
+        "name": {
+          "ko": "용과 단장의 훈련",
+          "en": "The Dragon and the Captain",
+          "ja": "龍と団長の訓練"
+        },
+        "description": {
+          "ko": "인연 포인트 60 이상일 때 추가 힘 능력치 획득 +1",
+          "en": "When Bond Points are at 60 or higher Additional Strength Stat Gain +1",
+          "ja": "絆ポイントが60以上の場合 追加力ステータス獲得 +1"
+        },
+        "unlockLevel": 35
+      },
+      "effects": {
+        "journeyStart": [
+          {
+            "unlockLevel": 25,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "힘",
+              "en": "Strength",
+              "ja": "力"
+            },
+            "isRate": false,
+            "valueInt": 0,
+            "valueRate": 0,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 6,
+                "display": "6"
+              },
+              "40": {
+                "value": 6,
+                "display": "6"
+              },
+              "45": {
+                "value": 7,
+                "display": "7"
+              },
+              "50": {
+                "value": 7,
+                "display": "7"
+              }
+            }
+          },
+          {
+            "unlockLevel": 20,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "인연 포인트 증가",
+              "en": "Bond Points Gain",
+              "ja": "絆ポイント増加"
+            },
+            "isRate": false,
+            "valueInt": 0,
+            "valueRate": 0,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 12,
+                "display": "12"
+              },
+              "40": {
+                "value": 13,
+                "display": "13"
+              },
+              "45": {
+                "value": 14,
+                "display": "14"
+              },
+              "50": {
+                "value": 15,
+                "display": "15"
+              }
+            }
+          }
+        ],
+        "training": [
+          {
+            "unlockLevel": 1,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "훈련 효과 상승",
+              "en": "Training Effectiveness",
+              "ja": "トレーニングの効果上昇"
+            },
+            "isRate": true,
+            "valueInt": 0,
+            "valueRate": 800,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 1208,
+                "display": "12.08%"
+              },
+              "40": {
+                "value": 1268,
+                "display": "12.68%"
+              },
+              "45": {
+                "value": 1328,
+                "display": "13.28%"
+              },
+              "50": {
+                "value": 1388,
+                "display": "13.88%"
+              }
+            }
+          },
+          {
+            "unlockLevel": 5,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "컨디션 효과 상승",
+              "en": "Condition Effect Increase",
+              "ja": "コンディション効果上昇"
+            },
+            "isRate": true,
+            "valueInt": 0,
+            "valueRate": 0,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 510,
+                "display": "5.1%"
+              },
+              "40": {
+                "value": 538,
+                "display": "5.38%"
+              },
+              "45": {
+                "value": 580,
+                "display": "5.8%"
+              },
+              "50": {
+                "value": 608,
+                "display": "6.08%"
+              }
+            }
+          },
+          {
+            "unlockLevel": 35,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "추가 잠재력 포인트 획득",
+              "en": "Additional Potential Points",
+              "ja": "追加潜在力ポイントの獲得"
+            },
+            "isRate": false,
+            "valueInt": 0,
+            "valueRate": 0,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 2,
+                "display": "2"
+              },
+              "40": {
+                "value": 3,
+                "display": "3"
+              },
+              "45": {
+                "value": 4,
+                "display": "4"
+              },
+              "50": {
+                "value": 5,
+                "display": "5"
+              }
+            }
+          }
+        ],
+        "telepathy": [
+          {
+            "unlockLevel": 25,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "감응 훈련 발생 확률 상승",
+              "en": "Sensory Training Chance",
+              "ja": "感応トレーニングの発生率の上昇"
+            },
+            "isRate": false,
+            "valueInt": 0,
+            "valueRate": 0,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 275,
+                "display": "275"
+              },
+              "40": {
+                "value": 300,
+                "display": "300"
+              },
+              "45": {
+                "value": 325,
+                "display": "325"
+              },
+              "50": {
+                "value": 350,
+                "display": "350"
+              }
+            }
+          },
+          {
+            "unlockLevel": 1,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "초감응 훈련 효과 상승",
+              "en": "Super Sensory Training Effectiveness",
+              "ja": "超感応トレーニングの効果上昇"
+            },
+            "isRate": true,
+            "valueInt": 0,
+            "valueRate": 1200,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 1948,
+                "display": "19.48%"
+              },
+              "40": {
+                "value": 2058,
+                "display": "20.58%"
+              },
+              "45": {
+                "value": 2168,
+                "display": "21.68%"
+              },
+              "50": {
+                "value": 2278,
+                "display": "22.78%"
+              }
+            }
+          }
+        ],
+        "supportQuest": []
+      },
+      "events": [
+        {
+          "id": 710640101,
+          "name": {
+            "ko": "동상이몽",
+            "en": "Same Place, Different Worlds",
+            "ja": "同床異夢"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "",
+                "en": "",
+                "ja": ""
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 15,
+                    "max": 15,
+                    "rewardStat": "JST_POWER",
+                    "statName": {
+                      "ko": "힘",
+                      "en": "Strength",
+                      "ja": "力"
+                    },
+                    "icon": "./data/arcana-assets/status/power.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 10,
+                    "max": 10,
+                    "rewardStat": "JST_FOCUS",
+                    "statName": {
+                      "ko": "집중",
+                      "en": "Focus",
+                      "ja": "集中"
+                    },
+                    "icon": "./data/arcana-assets/status/focus.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAMINA",
+                    "min": 10,
+                    "max": 10
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 20001,
+                    "min": 1,
+                    "max": 1
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        },
+        {
+          "id": 710640102,
+          "name": {
+            "ko": "하고 싶은 이야기",
+            "en": "The Story I Want to Tell",
+            "ja": "書きたい物語"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "",
+                "en": "",
+                "ja": ""
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 5,
+                    "max": 5,
+                    "rewardStat": "JST_POWER",
+                    "statName": {
+                      "ko": "힘",
+                      "en": "Strength",
+                      "ja": "力"
+                    },
+                    "icon": "./data/arcana-assets/status/power.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 5,
+                    "max": 5,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_CONDITION",
+                    "min": 1,
+                    "max": 1
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 21007,
+                    "min": 1,
+                    "max": 1
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        },
+        {
+          "id": 710640103,
+          "name": {
+            "ko": "독자는 언제나 옳다",
+            "en": "The Reader Is Always Right",
+            "ja": "読者は常に正しい"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "시집에 도전해 보자.",
+                "en": "Let's try a poetry collection.",
+                "ja": "詩集に挑戦してみよう。"
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 12,
+                    "max": 12,
+                    "rewardStat": "JST_POWER",
+                    "statName": {
+                      "ko": "힘",
+                      "en": "Strength",
+                      "ja": "力"
+                    },
+                    "icon": "./data/arcana-assets/status/power.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 8,
+                    "max": 8,
+                    "rewardStat": "JST_FOCUS",
+                    "statName": {
+                      "ko": "집중",
+                      "en": "Focus",
+                      "ja": "集中"
+                    },
+                    "icon": "./data/arcana-assets/status/focus.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_POTEN_POINT",
+                    "min": 20,
+                    "max": 20
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 11064,
+                    "min": 1,
+                    "max": 1
+                  }
+                ]
+              ],
+              "failureRewards": []
+            },
+            {
+              "name": {
+                "ko": "내면의 야수를 풀어!",
+                "en": "Unleash your inner beast!",
+                "ja": "内なる獣を解き放て！"
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 8,
+                    "max": 8,
+                    "rewardStat": "JST_POWER",
+                    "statName": {
+                      "ko": "힘",
+                      "en": "Strength",
+                      "ja": "力"
+                    },
+                    "icon": "./data/arcana-assets/status/power.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 10,
+                    "max": 10,
+                    "rewardStat": "JST_FOCUS",
+                    "statName": {
+                      "ko": "집중",
+                      "en": "Focus",
+                      "ja": "集中"
+                    },
+                    "icon": "./data/arcana-assets/status/focus.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_POTEN_POINT",
+                    "min": 20,
+                    "max": 20
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 11064,
+                    "min": 1,
+                    "max": 1
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        }
+      ],
+      "source": "https://ss.espr.gg/ko/database/arcanas/a-tribute-to-you",
+      "capturedAt": "2026-12-03T03:24:50.551866+00:00"
     }
-  ]
+  ],
+  "lastNewSyncAt": "2026-12-03T03:24:50.551866+00:00"
 }
