@@ -69,8 +69,9 @@ jobs:
         run: |
           title="구원자 추천 자동 갱신 실패"
           body="실행: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"$'\n\n'"추출 종료코드 ${{ steps.extract.outputs.code }}, 테스트 종료코드 ${{ steps.tests.outputs.code }}"$'\n\n```\n'"$(tail -20 "$RUNNER_TEMP/extract.log" 2>/dev/null)"$'\n'"$(cat "$RUNNER_TEMP/test.log" 2>/dev/null)"$'\n```'
-          if [ -z "$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number')" ]; then
+          num="$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number')"
+          if [ -z "$num" ]; then
             gh issue create --title "$title" --body "$body"
           else
-            echo "이미 열린 이슈가 있어 새로 만들지 않음"
+            gh issue comment "$num" --body "$body"      # 열린 이슈가 있어도 새 실패를 댓글로 남긴다(12/04: 조용히 넘어가 하루 넘게 몰랐음)
           fi
